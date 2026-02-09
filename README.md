@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:abraham.madathil@gmail.com">📧 Email</a> •
   <a href="https://www.linkedin.com/in/abrahammadathil">💼 LinkedIn</a> •
-  💻 GitLab: madathil22
+  💻 GitHub: madathil22
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 🚀 Executive Summary
 
-Technology leader with **20+ years** of experience delivering **mission-critical enterprise platforms** across banking and financial services.
+Technology leader with **20+ years** of experience delivering **mission-critical enterprise platforms** across global banking and financial services.
 
 Known for:
 
@@ -28,23 +28,23 @@ Known for:
 - Delivering **high-reliability regulatory systems**
 - Embedding **AI, automation, and shift-left quality**
 
-Focused on building platforms that scale to **future enterprise and AI-native architectures**.
+Focused on building platforms that scale toward **AI-native, cloud-first enterprise architectures**.
 
 ---
 
 ## 🧠 Technical Landscape
 
-### 🎨 Frontend
-React • TypeScript • JavaScript • HTML5 • SASS
+### 🎨 Frontend  
+React • TypeScript • JavaScript • HTML5 • SASS  
 
-### ⚙️ Backend
-Java (8 → 17) • Spring Boot • Spring Batch • Kafka • Docker • Kubernetes
+### ⚙️ Backend  
+Java (8 → 17) • Spring Boot • Spring Batch • Kafka • Docker • Kubernetes  
 
-### ☁️ Cloud & DevOps
-Azure • AKS • App Services • GitLab • Gradle • Maven
+### ☁️ Cloud & DevOps  
+Azure • AKS • App Services • GitLab • Gradle • Maven  
 
-### 🗄 Data & Systems
-Oracle • Sybase • Unix • Windows
+### 🗄 Data & Systems  
+Oracle • Sybase • Unix • Windows  
 
 ---
 
@@ -70,58 +70,72 @@ Oracle • Sybase • Unix • Windows
 
 # 💼 Professional Experience
 
-## 🏦 UBS — Director  
-### MOSG 2.0 (2022 – Present)
+## 🏦 UBS
 
+### **Director — 6 years (2020–Present)**
+
+#### MOSG 2.0 (2022–Present)
 **Roles:** Project Lead • Staff Engineer • Software Manager • Solutions Architect  
 **Stack:** Java 17 • Spring Boot 3 • React 18 • TypeScript • Azure  
 
 **Impact**
-- Driving **next-gen cloud architecture** for mortgage platforms  
+- Driving **next-generation cloud architecture** for mortgage platforms  
 - Enabling **scalable, resilient enterprise services**  
 - Aligning **engineering strategy with business growth**
 
----
-
-## 🏦 UBS — Director  
-### Corporate Lending (2020 – 2022)
-
+#### Corporate Lending (2020–2022)
 Led modernization of enterprise lending systems using:
 
 Java • Spring • Docker • Kubernetes • Oracle • Azure
 
 ---
 
-## 🏦 UBS — Associate Director  
-### MOSG (2017 – 2020)
+### **Associate Director — 3 years (2017–2020)**
 
-Architected mortgage origination platform supporting **MBS pricing & structuring**.
+#### MOSG (Mortgage Origination Service Group)
+Architected platform supporting **MBS pricing & structuring**.
 
 Delivered:
 
 - Cloud modernization roadmap  
-- Zero-downtime upgrades  
+- Zero-downtime system upgrades  
 - Engineering quality transformation  
 
 ---
 
-## 🏦 Citigroup — Vice President  
-### Counterparty Credit Risk Platform
+## 🏦 Citigroup
 
-UI architecture leadership across:
+### **Vice President — ~3 years (2014–2017)**  
+Led UI and platform engineering across enterprise risk and analytics systems.
 
-- Data analytics visualization  
-- Rule-driven risk shock engine  
-- Modular CVA valuation platform  
+#### Counterparty Credit Risk Platform
+- Data analytics visualization and pivot-driven insights  
+- Rule-based shock engine using Drools  
+- Modular CVA valuation architecture  
 
 🏆 **Recipient — Citi Dazzle Award**
 
 ---
 
-# 🕰 Career Foundations
+## 🕰 Earlier Career Foundations
 
-Citigroup • UBS • Lehman Brothers • Finicity • IndiaIdeas  
-Progression from **developer → architect → enterprise director**.
+- **Citigroup / Norgate Technology — ~5 years**  
+  Technology Management Dashboard • Headcount Analysis  
+
+- **UBS / AurionPro — ~1 year**  
+  Lynx platform (Senior Developer)
+
+- **Jaxtr — ~1 year**  
+  Support Engineering
+
+- **Lehman Brothers — ~1 year**  
+  Developer
+
+- **Finicity (In2M) — ~1 year**  
+  Associate Software Engineer
+
+- **IndiaIdeas Ltd — ~1 year**  
+  Software Developer
 
 ---
 
